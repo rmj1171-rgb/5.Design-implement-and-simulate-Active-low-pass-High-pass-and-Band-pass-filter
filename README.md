@@ -74,33 +74,52 @@ Let Ri = Rf = 10 KΩ
 
 **LPF:**
   **CIRCUIT DIAGRAM**
+<img width="1280" height="775" alt="649ec95f-36d2-4575-8a3f-091d7f6848fa" src="https://github.com/user-attachments/assets/a73bfdaf-8e6b-426c-8b6b-8818c69acf15" />
 
 
   **MODEL GRAPH:**
+<img width="1214" height="519" alt="570ec922-6e35-456c-8df3-a07715ce0d4d" src="https://github.com/user-attachments/assets/ea3facb6-ba43-43f5-b7a7-33995878d347" />
 
 
   **TABULATION:**
- 
+ <img width="1280" height="776" alt="7264495e-e537-4090-8506-4aaa950ea5b8" src="https://github.com/user-attachments/assets/82e2c4bd-0bf4-4472-81bb-82234d55b7d1" />
 
+  **GRAPH:**
+  <img width="1156" height="867" alt="46aa2a99-f103-4062-9a44-c668cddd50d4" src="https://github.com/user-attachments/assets/2d0925f4-5cb0-4af2-9738-faa70e3355ef" />
 
 
 **HPF:**
   **CIRCUIT DIAGRAM**
+   <img width="1280" height="984" alt="1dea4b17-ffa8-48fc-b8ac-6d6f9413bfed" src="https://github.com/user-attachments/assets/940be9b3-2cdf-4059-a4ba-4718645d2cdd" />
 
 
   **MODEL GRAPH:**
+  <img width="1210" height="564" alt="5d9e9959-5c1b-4d43-b07d-78c2007f95eb" src="https://github.com/user-attachments/assets/2f9fd3ce-30fa-410b-b03f-7a6f79c0abcd" />
 
 
   **TABULATION:**
+  <img width="1280" height="698" alt="aa537d78-849c-43d9-b5d5-4a095d5f7a3b" src="https://github.com/user-attachments/assets/5779f614-fd19-4ac5-a32a-da9947991f1e" />
+
+ **GRAPH:**
+ <img width="1280" height="969" alt="4514cffa-e3bd-426f-889b-727ff2874257" src="https://github.com/user-attachments/assets/a7c20c9f-284b-48c6-92d9-ada7d903617d" />
+
 
   **BPF:**
-  **CIRCUIT DIAGRAM**
+  **CIRCUIT DIAGRAM:**
+   <img width="1198" height="603" alt="55a6ad7b-3249-4a88-b466-5b39ee422d88" src="https://github.com/user-attachments/assets/3b428905-1042-4089-87b3-7c64d34a6c95" />
 
 
   **MODEL GRAPH:**
+   <img width="1135" height="567" alt="c8d1d441-cb0c-41fb-9c08-db1838a8d031" src="https://github.com/user-attachments/assets/d8acdeb6-b1d0-42c5-8be9-c719e4dc650f" />
 
 
   **TABULATION:**
+  <img width="1280" height="806" alt="497cd663-455c-40ad-b767-ef06f3fc5804" src="https://github.com/user-attachments/assets/5ab3d8c3-6493-4e8c-8871-bd28fb80dd52" />
+
+
+ **GRAPH:**
+ <img width="1280" height="991" alt="08db5aaa-ccbf-4d3e-8260-d28156713ffc" src="https://github.com/user-attachments/assets/13ee0bca-4cd1-4e3d-b5d6-f10790e2ebc3" />
+
 
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
@@ -112,7 +131,20 @@ Let Ri = Rf = 10 KΩ
 •	Click on the run option ->simulation window opens->place the probe ->output graph is obtained.
  
   **LT SPICE**
-  **CIRCUIT and Waveform**
+  **CIRCUIT and Waveform:**
+  **LPF:**
+  <img width="985" height="1280" alt="f4d9e203-6c7f-46ac-a6b3-89bbdcbd798f" src="https://github.com/user-attachments/assets/b9e4867f-b5c7-46bc-a503-ae8985e3990c" />
+  <img width="976" height="1280" alt="b7bab521-506d-46d3-8c35-8ed4dddb47f5" src="https://github.com/user-attachments/assets/3f4dc1db-d7b3-4bca-a4cb-82516900a557" />
+
+  **HPF:**
+  <img width="992" height="1280" alt="ee7b58b1-ffd2-4592-ba49-0358eccf2d11" src="https://github.com/user-attachments/assets/4846876c-5b41-47eb-967f-4b95c8df16bb" />
+  <img width="968" height="1280" alt="deae9d3e-37e5-45d1-b113-7f3a511a6f6e" src="https://github.com/user-attachments/assets/4bfe9c9a-88ec-483b-abce-6b19618955f2" />
+
+
+  **BPF:**
+  <img width="971" height="1280" alt="5c9cf695-9d5e-427e-a3e1-971a715e7d7d" src="https://github.com/user-attachments/assets/2e991711-4bdc-475b-9578-f14c743a260b"  />
+  <img width="988" height="1280" alt="922900b2-3aae-4cbd-8b21-a85e04c402f2" src="https://github.com/user-attachments/assets/eb03f23f-9036-4a4f-92d1-1f99c12f50e8" />
+
   
 
 **RESULT:**
